@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>许晨昊</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    --text: #111;
+    --text-secondary: #555;
+    --text-tertiary: #999;
+    --bg: #fff;
+    --rule: #ddd;
+    --link: #1a6bc4;
+    --link-hover: #0d4a8e;
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", "PingFang SC", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    padding: 0 5vw 120px 5vw;
+  }
+
+  hr {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 100px 0;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  a:hover { color: var(--link-hover); }
+
+  /* ── Hero ── */
+  .hero {
+    padding-top: min(20vh, 180px);
+    padding-bottom: 40px;
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  .hero .pinyin {
+    font-size: clamp(0.8rem, 1.4vw, 0.9rem);
+    font-weight: 400;
+    color: var(--text-tertiary);
+    letter-spacing: 0.12em;
+    margin-bottom: 36px;
+  }
+  .hero p {
+    font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+    color: var(--text-secondary);
+    max-width: 560px;
+    line-height: 1.85;
+  }
+
+  /* ── Section headings ── */
+  .sec-heading {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-tertiary);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+
+  /* ── About ── */
+  .about p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin-bottom: 18px;
+    line-height: 1.85;
+  }
+  .about p:last-child { margin-bottom: 0; }
+
+  /* ── Skills (text blocks) ── */
+  .skill-block {
+    margin-bottom: 28px;
+    max-width: 620px;
+  }
+  .skill-block:last-child { margin-bottom: 0; }
+  .skill-block strong {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+    display: inline-block;
+    min-width: 90px;
+    margin-right: 8px;
+  }
+  .skill-block span {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.9;
+  }
+
+  /* ── Projects ── */
+  .project {
+    margin-bottom: 36px;
+    max-width: 620px;
+  }
+  .project:last-child { margin-bottom: 0; }
+  .project h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .project .domain {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+  }
+  .project p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.85;
+  }
+
+  /* ── Contact ── */
+  .contact {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+  }
+  .contact .sep {
+    color: var(--rule);
+    margin: 0 12px;
+  }
+
+  /* ── Mobile ── */
+  @media (max-width: 600px) {
+    body { padding: 0 24px 80px 24px; }
+    .hero { padding-top: 100px; }
+    hr { margin: 64px 0; }
+    .skill-block strong { display: block; margin-bottom: 2px; min-width: auto; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════ Hero ══════════ -->
+<section class="hero">
+  <h1>许晨昊</h1>
+  <div class="pinyin">Xu Chenhao</div>
+  <p>
+    电子信息方向在读硕士。研究方向为强化学习（DRL）与智能调度优化。
+    同时在自学 LLM Agent 应用开发，业余探索游戏引擎。
+  </p>
+</section>
+
+<hr>
+
+<!-- ══════════ About ══════════ -->
+<section>
+  <p class="sec-heading">关于</p>
+  <div class="about">
+    <p>
+      目前就读于电子信息专业，硕士研究生阶段。主要探索将大语言模型与工程实践相结合，构建具备实际可用性的 AI 应用系统。
+    </p>
+    <p>
+      AI 应用开发方向，关注 LLM Agent 架构设计、Function Calling 与 MCP 协议，以及面向实际业务场景的可交互 Demo 构建。
+    </p>
+    <p>
+      智能优化调度方向，研究强化学习（DRL）、演化算法与 DAG 建模在工作流调度问题中的应用，结合事件驱动仿真进行多场景实验评估。
+    </p>
+  </div>
+</section>
+
+<hr>
+
+<!-- ══════════ Skills ══════════ -->
+<section>
+  <p class="sec-heading">技能</p>
+
+  <div class="skill-block">
+    <strong>AI/ML</strong>
+    <span>LangChain, LangGraph, OpenAI API, Function Calling, MCP, Prompt Engineering, Embedding, Vector DB</span>
+  </div>
+  <div class="skill-block">
+    <strong>Python</strong>
+    <span>Python 3.x, FastAPI, Pydantic, asyncio, SQLAlchemy, pytest, Poetry/uv, Docker</span>
+  </div>
+  <div class="skill-block">
+    <strong>算法</strong>
+    <span>PyTorch, Gymnasium, DRL (PPO/DQN), GA, PSO, DAG 建模, 事件驱动仿真, NumPy, SciPy, Matplotlib</span>
+  </div>
+  <div class="skill-block">
+    <strong>工具</strong>
+    <span>Git/GitHub, Linux (Ubuntu), VS Code, PostgreSQL, Redis, Vercel, CI/CD</span>
+  </div>
+</section>
+
+<hr>
+
+<!-- ══════════ Projects ══════════ -->
+<section>
+  <p class="sec-heading">项目方向</p>
+
+  <div class="project">
+    <h3>LLM Agent Applications</h3>
+    <p class="domain">AI 应用开发</p>
+    <p>
+      关注 Agent Workflow 设计、Function Calling 与外部 API 工具调用、RAG 知识检索与增强、长期记忆管理。探索 LangChain / LangGraph 框架与 MCP 协议在实际任务中的落地路径。
+    </p>
+  </div>
+
+  <div class="project">
+    <h3>Scheduling & Optimization</h3>
+    <p class="domain">调度与智能优化</p>
+    <p>
+      关注工作流调度问题的 DAG 建模与求解，结合强化学习（DRL）和演化算法（GA/PSO）设计智能调度策略。使用事件驱动仿真框架进行多场景实验评估。
+    </p>
+  </div>
+</section>
+
+<hr>
+
+<!-- ══════════ Contact ══════════ -->
+<section>
+  <p class="sec-heading">联系</p>
+  <p class="contact">
+    杭州<span class="sep">/</span>
+    <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+  </p>
+</section>
+
+</body>
+</html>
